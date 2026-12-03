@@ -3339,11 +3339,53 @@
     "latin_name": "Poti"
   },
   {
+    "name": "Поти (паром эксп. на Кавказ)",
+    "code": "576108",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (parom, exp., Kavkaz)"
+  },
+  {
+    "name": "Поти (паром, эксп. на Варну)",
+    "code": "572003",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (parom, exp.Varna)"
+  },
+  {
+    "name": "Поти (паром, эксп. на Констанцу)",
+    "code": "572605",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (parom, exp. Konstantsa)"
+  },
+  {
+    "name": "Поти (паром, эксп. на Паромная)",
+    "code": "572304",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (parom, exp. Paromnaya)"
+  },
+  {
+    "name": "Поти (паромная-эксп. на Керчь)",
+    "code": "576409",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (parom, exp., Kerch)"
+  },
+  {
     "name": "Поти (порт, эксп.)",
     "code": "572200",
     "country": "Грузия",
     "country_code": "GE",
-    "latin_name": "Poti (port"
+    "latin_name": "Poti (port, exp.)"
+  },
+  {
+    "name": "Поти (эксп.)",
+    "code": "576201",
+    "country": "Грузия",
+    "country_code": "GE",
+    "latin_name": "Poti (exp.)"
   },
   {
     "name": "МАЧ",
@@ -16977,8 +17019,8 @@
     "code": "035404",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Октябрьская",
-    "latin_name": ""
+    "latin_name": "Avtovo (perev.)",
+    "railway": "Октябрьская"
   },
   {
     "name": "Автово (эксп.)",
@@ -18841,16 +18883,16 @@
     "code": "616803",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Приволжская",
-    "latin_name": ""
+    "latin_name": "Astrakhan I",
+    "railway": "Северо-Кавказская"
   },
   {
     "name": "Астрахань II",
     "code": "616907",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Приволжская",
-    "latin_name": ""
+    "latin_name": "Astrakhan II",
+    "railway": "Северо-Кавказская"
   },
   {
     "name": "Асфальтная",
@@ -20385,8 +20427,8 @@
     "code": "862305",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Западно-Сибирская",
-    "latin_name": ""
+    "latin_name": "Belovo",
+    "railway": "Красноярская"
   },
   {
     "name": "Белоглинская",
@@ -22626,7 +22668,7 @@
     "country": "Россия",
     "country_code": "RU",
     "railway": "Северо-Кавказская",
-    "latin_name": "Buynaksk"
+    "latin_name": ""
   },
   {
     "name": "Буйневич (пп)",
@@ -25881,8 +25923,8 @@
     "code": "034007",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Октябрьская",
-    "latin_name": ""
+    "latin_name": "Gatchina-Tovarnaya-Baltiyskaya",
+    "railway": "Октябрьская"
   },
   {
     "name": "Гачки",
@@ -29818,7 +29860,7 @@
     "country": "Россия",
     "country_code": "RU",
     "railway": "Куйбышевская",
-    "latin_name": "Zhigulevskoe More"
+    "latin_name": ""
   },
   {
     "name": "Жигулевское Море (перев.)",
@@ -29826,7 +29868,7 @@
     "country": "Россия",
     "country_code": "RU",
     "railway": "Куйбышевская",
-    "latin_name": "Zhigulevskoe More (perev.)"
+    "latin_name": ""
   },
   {
     "name": "Жигулевское Море (эксп.)",
@@ -29834,7 +29876,7 @@
     "country": "Россия",
     "country_code": "RU",
     "railway": "Куйбышевская",
-    "latin_name": "Zhigulevskoe More (eksp.)"
+    "latin_name": ""
   },
   {
     "name": "Жигули (рзд)",
@@ -30017,32 +30059,32 @@
     "code": "946801",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Забайкальская",
-    "latin_name": ""
+    "latin_name": "Zabaykalsk",
+    "railway": "Дальневосточная"
   },
   {
-    "name": "Забайкальск (эксп. ДСВН)",
+    "name": "Забайкальск (эксп.ДСВН)",
     "code": "946905",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Забайкальская",
-    "latin_name": ""
+    "latin_name": "Zabaykalsk (eksp.DSVN)",
+    "railway": "Дальневосточная"
   },
   {
-    "name": "Забайкальск (эксп. ЗЧ)",
+    "name": "Забайкальск (эксп.ЗЧ)",
     "code": "947109",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Забайкальская",
-    "latin_name": ""
+    "latin_name": "Zabaykalsk (eksp.ZCH)",
+    "railway": "Дальневосточная"
   },
   {
-    "name": "Забайкальск (эксп. КЖД)",
+    "name": "Забайкальск (эксп.КЖД)",
     "code": "947005",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Забайкальская",
-    "latin_name": ""
+    "latin_name": "Zabaykalsk (eksp.KZHD)",
+    "railway": "Дальневосточная"
   },
   {
     "name": "Забелье",
@@ -34233,16 +34275,16 @@
     "code": "816203",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Южно-Уральская",
-    "latin_name": ""
+    "latin_name": "Kartaly I",
+    "railway": "Западно-Сибирская"
   },
   {
     "name": "Карталы I (эксп.)",
     "code": "816504",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Южно-Уральская",
-    "latin_name": ""
+    "latin_name": "Kartaly I (eksp.)",
+    "railway": "Западно-Сибирская"
   },
   {
     "name": "Карталы II",
@@ -35425,8 +35467,8 @@
     "code": "869003",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Крымская",
-    "latin_name": ""
+    "latin_name": "Kirovskaya",
+    "railway": "Красноярская"
   },
   {
     "name": "Кирон (рзд)",
@@ -38113,8 +38155,8 @@
     "code": "869501",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Крымская",
-    "latin_name": ""
+    "latin_name": "Krasnoperekopsk",
+    "railway": "Красноярская"
   },
   {
     "name": "Красноселка",
@@ -38153,8 +38195,8 @@
     "code": "869107",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Крымская",
-    "latin_name": ""
+    "latin_name": "Krasnoflotskaya",
+    "railway": "Красноярская"
   },
   {
     "name": "Красноярка (обп)",
@@ -39757,6 +39799,14 @@
     "latin_name": ""
   },
   {
+    "name": "Кутейниково",
+    "code": "901507",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Kuteynikovo",
+    "railway": "Дальневосточная"
+  },
+  {
     "name": "Кутейниковская",
     "code": "519571",
     "country": "Россия",
@@ -40483,6 +40533,14 @@
     "country_code": "RU",
     "railway": "Свердловская",
     "latin_name": ""
+  },
+  {
+    "name": "Легендарная",
+    "code": "958103",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Legendarnaya",
+    "railway": "Дальневосточная"
   },
   {
     "name": "Ледмозеро",
@@ -42065,8 +42123,8 @@
     "code": "190008",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Lyublino-Sortirovochnoe",
+    "railway": "Московская"
   },
   {
     "name": "Любница",
@@ -44473,40 +44531,40 @@
     "code": "198002",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Moskva-Tovarnaya-Kievskaya",
+    "railway": "Московская"
   },
   {
     "name": "Москва-Товарная-Курская",
     "code": "191509",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Moskva-Tovarnaya-Kurskaya",
+    "railway": "Московская"
   },
   {
     "name": "Москва-Товарная-Павелецкая",
     "code": "193504",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Moskva-Tovarnaya-Paveletskaya",
+    "railway": "Московская"
   },
   {
     "name": "Москва-Товарная-Рязанская",
     "code": "194009",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Moskva-Tovarnaya-Ryazanskaya",
+    "railway": "Московская"
   },
   {
     "name": "Москва-Товарная-Смоленская",
     "code": "198207",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Moskva-Tovarnaya-Smolenskaya",
+    "railway": "Московская"
   },
   {
     "name": "Москва-Южный Порт",
@@ -45613,12 +45671,12 @@
     "latin_name": ""
   },
   {
-    "name": "Наушки (эксп. ДСВН)",
+    "name": "Наушки",
     "code": "937200",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Восточно-Сибирская",
-    "latin_name": ""
+    "latin_name": "Naushki",
+    "railway": "Дальневосточная"
   },
   {
     "name": "Наушки (эксп. КЖД)",
@@ -45947,6 +46005,14 @@
     "country_code": "RU",
     "railway": "Октябрьская",
     "latin_name": ""
+  },
+  {
+    "name": "Нелазское",
+    "code": "046201",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Nelazskoe",
+    "railway": "Октябрьская"
   },
   {
     "name": "Нелидово",
@@ -46369,8 +46435,8 @@
     "code": "260003",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Горьковская",
-    "latin_name": ""
+    "latin_name": "Nizhniy Novgorod-Sortirovochnyy",
+    "railway": "Горьковская"
   },
   {
     "name": "Нижний Тагил",
@@ -48461,14 +48527,6 @@
     "latin_name": ""
   },
   {
-    "name": "Оренбург",
-    "code": "811905",
-    "country": "Россия",
-    "country_code": "RU",
-    "railway": "Южно-Уральская",
-    "latin_name": ""
-  },
-  {
     "name": "Орехово",
     "code": "037804",
     "country": "Россия",
@@ -48553,8 +48611,8 @@
     "code": "810006",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Южно-Уральская",
-    "latin_name": ""
+    "latin_name": "Orsk",
+    "railway": "Западно-Сибирская"
   },
   {
     "name": "Орск-Новый Город",
@@ -49363,6 +49421,14 @@
     "country_code": "RU",
     "railway": "Дальневосточная",
     "latin_name": ""
+  },
+  {
+    "name": "Партизаны",
+    "code": "821803",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Partizany",
+    "railway": "Западно-Сибирская"
   },
   {
     "name": "Парфино",
@@ -56513,8 +56579,8 @@
     "code": "177408",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Roslavl I",
+    "railway": "Московская"
   },
   {
     "name": "Рославль II",
@@ -57617,24 +57683,24 @@
     "code": "030006",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Октябрьская",
-    "latin_name": ""
-  },
-  {
-    "name": "Санкт-Петербург-Тов.-Витебский",
-    "code": "033502",
-    "country": "Россия",
-    "country_code": "RU",
-    "railway": "Октябрьская",
-    "latin_name": ""
+    "latin_name": "Sankt-Peterburg-Sort.-Moskovskiy",
+    "railway": "Октябрьская"
   },
   {
     "name": "Санкт-Петербург-Тов.-Московский",
     "code": "031808",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Октябрьская",
-    "latin_name": ""
+    "latin_name": "Sankt-Peterburg-Tov.-Moskovskiy",
+    "railway": "Октябрьская"
+  },
+  {
+    "name": "Санкт-Петербург-Товарный-Витебский",
+    "code": "033502",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Sankt-Peterburg-Tovarnyy-Vitebskiy",
+    "railway": "Октябрьская"
   },
   {
     "name": "Санкт-Петербург-Финляндский",
@@ -59505,8 +59571,8 @@
     "code": "170108",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Smolensk",
+    "railway": "Московская"
   },
   {
     "name": "Смоленск-Сортировочный",
@@ -60027,6 +60093,14 @@
     "country_code": "RU",
     "railway": "Юго-Восточная",
     "latin_name": ""
+  },
+  {
+    "name": "Соль-Илецк I",
+    "code": "811905",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Sol-Iletsk I",
+    "railway": "Западно-Сибирская"
   },
   {
     "name": "Сольвычегодск",
@@ -61177,8 +61251,8 @@
     "code": "204408",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Московская",
-    "latin_name": ""
+    "latin_name": "Suzemka (eksp.)",
+    "railway": "Московская"
   },
   {
     "name": "Сузун",
@@ -61697,16 +61771,16 @@
     "code": "635607",
     "country": "Россия",
     "country_code": "RU",
-    "latin_name": "Syzran I",
-    "railway": "Куйбышевская"
+    "railway": "Куйбышевская",
+    "latin_name": ""
   },
   {
     "name": "Сызрань II",
     "code": "635503",
     "country": "Россия",
     "country_code": "RU",
-    "latin_name": "Syzran II",
-    "railway": "Куйбышевская"
+    "railway": "Куйбышевская",
+    "latin_name": ""
   },
   {
     "name": "Сызрань-Город",
@@ -64089,20 +64163,20 @@
     "code": "533600",
     "country": "Россия",
     "country_code": "RU",
-    "railway": "Северо-Кавказская",
-    "latin_name": ""
+    "latin_name": "Tuapse-Sortirovochnaya (perev.)",
+    "railway": "Северо-Кавказская"
+  },
+  {
+    "name": "Туапсе-Сортировочная (слив.)",
+    "code": "533507",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Tuapse-Sortirovochnaya (sliv.)",
+    "railway": "Северо-Кавказская"
   },
   {
     "name": "Туапсе-Сортировочная (эксп.)",
     "code": "533102",
-    "country": "Россия",
-    "country_code": "RU",
-    "railway": "Северо-Кавказская",
-    "latin_name": ""
-  },
-  {
-    "name": "Туапсе-Сортировочная-Слив",
-    "code": "533507",
     "country": "Россия",
     "country_code": "RU",
     "railway": "Северо-Кавказская",
@@ -68229,6 +68303,14 @@
     "latin_name": ""
   },
   {
+    "name": "Челюскин",
+    "code": "821409",
+    "country": "Россия",
+    "country_code": "RU",
+    "latin_name": "Chelyuskin",
+    "railway": "Западно-Сибирская"
+  },
+  {
     "name": "Челябинск-Главный",
     "code": "800008",
     "country": "Россия",
@@ -71864,11 +71946,88 @@
     "latin_name": "Jabbor Rasulov"
   },
   {
+    "name": "Душанбе I",
+    "code": "745001",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Dushanbe I"
+  },
+  {
+    "name": "Душанбе II",
+    "code": "745309",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Dushanbe II"
+  },
+  {
     "name": "Исфара",
     "code": "748504",
     "country": "Таджикистан",
     "country_code": "TJ",
     "latin_name": "Isfara"
+  },
+  {
+    "name": "Канибадам",
+    "code": "748006",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Kanibadam"
+  },
+  {
+    "name": "Куляб",
+    "code": "745205",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Kulyab"
+  },
+  {
+    "name": "Курган-Тюбе",
+    "code": "745501",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Kurgan-Tyube"
+  },
+  {
+    "name": "Пахтаабад",
+    "code": "745809",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Pakhtaabad"
+  },
+  {
+    "name": "Пяндж",
+    "code": "745307",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Pyandzh"
+  },
+  {
+    "name": "Регар",
+    "code": "745807",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Regar"
+  },
+  {
+    "name": "Худжанд",
+    "code": "747802",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Khujand"
+  },
+  {
+    "name": "Шаартуз",
+    "code": "745405",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Shaartuz"
+  },
+  {
+    "name": "Яван",
+    "code": "745603",
+    "country": "Таджикистан",
+    "country_code": "TJ",
+    "latin_name": "Yavan"
   },
   {
     "name": "Ёлотен",
@@ -73103,39 +73262,53 @@
     "latin_name": "Turkmenabat-"
   },
   {
-    "name": "Туркменбаши-1",
+    "name": "Туркменбаши I",
     "code": "754505",
     "country": "Туркменистан",
     "country_code": "TM",
-    "latin_name": "Turkmenabashi-"
+    "latin_name": "Turkmenbashi I"
   },
   {
-    "name": "Туркменбаши-1 (эксп) на Алят",
+    "name": "Туркменбаши I (паром)",
+    "code": "754806",
+    "country": "Туркменистан",
+    "country_code": "TM",
+    "latin_name": "Turkmenbashi I (parom)"
+  },
+  {
+    "name": "Туркменбаши I (эксп.)",
     "code": "754609",
     "country": "Туркменистан",
     "country_code": "TM",
-    "latin_name": "Turkmenabashi-"
+    "latin_name": "Turkmenbashi I (eksp.)"
   },
   {
-    "name": "Туркменбаши-1 (эксп) на перевалку",
+    "name": "Туркменбаши I (эксп., перев.)",
     "code": "877508",
     "country": "Туркменистан",
     "country_code": "TM",
-    "latin_name": "Turkmenabashi-"
+    "latin_name": "Turkmenbashi I (eksp., perev.)"
   },
   {
-    "name": "Туркменбаши-2",
+    "name": "Туркменбаши I (эксп.паром на Актау-Порт)",
+    "code": "757005",
+    "country": "Туркменистан",
+    "country_code": "TM",
+    "latin_name": "Turkmenbashi I (eksp.parom na Aktau-Port)"
+  },
+  {
+    "name": "Туркменбаши II",
     "code": "754702",
     "country": "Туркменистан",
     "country_code": "TM",
-    "latin_name": "Turkmenabashi-"
+    "latin_name": "Turkmenbashi II"
   },
   {
-    "name": "Туркменбаши-2 (эксп) на Иран",
+    "name": "Туркменбаши II (эксп.)",
     "code": "877103",
     "country": "Туркменистан",
     "country_code": "TM",
-    "latin_name": "Turkmenabashi-"
+    "latin_name": "Turkmenbashi II (eksp.)"
   },
   {
     "name": "Узбой",
